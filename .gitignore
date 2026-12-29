@@ -1,0 +1,4 @@
+app-xct/work/
+dist/
+vendor/LinkLibs/.build/
+*.log
